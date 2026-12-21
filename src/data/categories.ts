@@ -1,9 +1,9 @@
 import { Category } from '../types/product';
 export const categories: Category[] = [
-  { id: 'knee-high', name: 'Knee High Compression Stockings', blurb: 'Everyday calf support for long days on your feet.', shape: 'leg', tint: '#E8EDF5' },
-  { id: 'thigh-high', name: 'Thigh High Compression Stockings', blurb: 'Full-leg support with a secure, comfortable top band.', shape: 'leg', tint: '#EFF3F9' },
-  { id: 'pantyhose', name: 'Compression Pantyhose', blurb: 'Waist-high support that stays smooth under clothing.', shape: 'pantyhose', tint: '#E8EDF5' },
-  { id: 'garments', name: 'Medical Compression Garments', blurb: 'Sleeves, binders and body support wear.', shape: 'garment', tint: '#F5F7FB' },
-  { id: 'travel', name: 'Travel Compression Socks', blurb: 'Light, breathable socks for flights and road trips.', shape: 'leg', tint: '#EFF3F9' },
-  { id: 'recovery', name: 'Support & Recovery Wear', blurb: 'Gentle support for rest days and recovery routines.', shape: 'garment', tint: '#E8EDF5' }
+  { id: 'stockings', name: 'Stockings', blurb: 'Knee high, thigh high, pantyhose and travel socks.', shape: 'leg', tint: '#E8EDF5' },
+  { id: 'sleeves-gloves', name: 'Arm Sleeves & Gloves', blurb: 'Comfortable support for arms and hands.', shape: 'sleeve', tint: '#EFF3F9' },
+  { id: 'binders-supports', name: 'Abdominal Binders & Supports', blurb: 'Adjustable support for the abdomen and waist.', shape: 'garment', tint: '#F5F7FB' },
+  { id: 'liposuction', name: 'Liposuction Garments', blurb: 'Body garments made for post-procedure wear.', shape: 'garment', tint: '#E8EDF5' },
+  { id: 'face-stump', name: 'Face Masks & Stump Supports', blurb: 'Specialised garments for face and limb support.', shape: 'garment', tint: '#EFF3F9' },
+  { id: 'silicone-gel', name: 'Silicone Gel Sheets', blurb: 'Soft, reusable sheets for scar care routines.', shape: 'sheet', tint: '#F5F7FB' }
 ];

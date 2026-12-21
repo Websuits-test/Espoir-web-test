@@ -1,14 +1,14 @@
 import { Product } from '../types/product';
 
 // OWNER NOTE: edit names, prices, sizes, colours, availability and descriptions here.
-// Add real photos with `images: ['/products/xyz.jpg']` (files in /public/products). Without images an SVG illustration is shown.
-// Ratings/review counts are SAMPLE data. Material / specs are generic placeholders – replace with verified product information.
+// Add real photos with `images: ['./products/xyz.jpg']` (files in /public/products). Without images an SVG illustration is shown.
+// grade / pressure / ratings / material are SAMPLE values – replace with your verified product information.
 export const products: Product[] = [
   {
-    "id": "premium-knee-high",
-    "slug": "premium-knee-high",
-    "name": "Premium Knee High Compression Stockings",
-    "category": "knee-high",
+    "id": "knee-high-stockings",
+    "slug": "knee-high-stockings",
+    "name": "Knee High Compression Stockings",
+    "category": "stockings",
     "shape": "leg",
     "price": 1499,
     "mrp": 1999,
@@ -33,14 +33,22 @@ export const products: Product[] = [
       }
     ],
     "compressionLevels": [
-      "Class 1",
-      "Class 2"
+      "Grade 1",
+      "Grade 2"
+    ],
+    "grade": "Grade 2",
+    "pressure": "20–30 mmHg",
+    "bestFor": "Long days on your feet",
+    "details": [
+      "Two-way stretch knit that moves with you",
+      "Comfortable, non-restrictive top band",
+      "Closed toe with seamless finish"
     ],
     "description": "Soft, breathable knee-length stockings with a comfortable top band for all-day wear.",
     "specs": [
       [
         "Type",
-        "Premium Knee High Compression Stockings"
+        "Knee High Compression Stockings"
       ],
       [
         "Fit",
@@ -51,7 +59,7 @@ export const products: Product[] = [
         "Sample data"
       ]
     ],
-    "material": "Nylon & elastane blend (sample – replace with verified material information)",
+    "material": "Knit blend (sample – replace with verified material information)",
     "care": [
       "Hand wash in lukewarm water with mild soap",
       "Do not bleach or wring",
@@ -65,10 +73,10 @@ export const products: Product[] = [
     "ratingCount": 128
   },
   {
-    "id": "medical-thigh-high",
-    "slug": "medical-thigh-high",
-    "name": "Medical Thigh High Compression Stockings",
-    "category": "thigh-high",
+    "id": "thigh-high-stockings",
+    "slug": "thigh-high-stockings",
+    "name": "Thigh High Compression Stockings",
+    "category": "stockings",
     "shape": "leg",
     "price": 1999,
     "mrp": 2599,
@@ -89,14 +97,22 @@ export const products: Product[] = [
       }
     ],
     "compressionLevels": [
-      "Class 1",
-      "Class 2"
+      "Grade 1",
+      "Grade 2"
+    ],
+    "grade": "Grade 2",
+    "pressure": "20–30 mmHg",
+    "bestFor": "Full-leg support through the day",
+    "details": [
+      "Full-leg length with secure top band",
+      "Smooth, lightweight knit",
+      "Wears neatly under clothing"
     ],
     "description": "Thigh-length stockings with a secure top band designed for comfort.",
     "specs": [
       [
         "Type",
-        "Medical Thigh High Compression Stockings"
+        "Thigh High Compression Stockings"
       ],
       [
         "Fit",
@@ -107,7 +123,7 @@ export const products: Product[] = [
         "Sample data"
       ]
     ],
-    "material": "Nylon & elastane blend (sample – replace with verified material information)",
+    "material": "Knit blend (sample – replace with verified material information)",
     "care": [
       "Hand wash in lukewarm water with mild soap",
       "Do not bleach or wring",
@@ -124,7 +140,7 @@ export const products: Product[] = [
     "id": "open-toe-stockings",
     "slug": "open-toe-stockings",
     "name": "Open Toe Compression Stockings",
-    "category": "knee-high",
+    "category": "stockings",
     "shape": "leg",
     "price": 1599,
     "mrp": 1999,
@@ -144,8 +160,16 @@ export const products: Product[] = [
       }
     ],
     "compressionLevels": [
-      "Class 1",
-      "Class 2"
+      "Grade 1",
+      "Grade 2"
+    ],
+    "grade": "Grade 2",
+    "pressure": "20–30 mmHg",
+    "bestFor": "Warm days and easy dressing",
+    "details": [
+      "Open toe for ventilation and easy wear",
+      "Soft, flat seams",
+      "Available in knee high length"
     ],
     "description": "Open-toe style for easy wear and ventilation, in a smooth knit.",
     "specs": [
@@ -162,7 +186,7 @@ export const products: Product[] = [
         "Sample data"
       ]
     ],
-    "material": "Nylon & elastane blend (sample – replace with verified material information)",
+    "material": "Knit blend (sample – replace with verified material information)",
     "care": [
       "Hand wash in lukewarm water with mild soap",
       "Do not bleach or wring",
@@ -176,10 +200,136 @@ export const products: Product[] = [
     "ratingCount": 74
   },
   {
+    "id": "compression-pantyhose",
+    "slug": "compression-pantyhose",
+    "name": "Compression Pantyhose",
+    "category": "stockings",
+    "shape": "pantyhose",
+    "price": 2399,
+    "mrp": 2999,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Beige",
+        "hex": "#E8CDB5"
+      },
+      {
+        "name": "Black",
+        "hex": "#1F2937"
+      }
+    ],
+    "compressionLevels": [
+      "Grade 1",
+      "Grade 2"
+    ],
+    "grade": "Grade 2",
+    "pressure": "20–30 mmHg",
+    "bestFor": "Waist-high support under clothing",
+    "details": [
+      "Waist-high with comfortable waistband",
+      "Smooth, sheer-look finish",
+      "Even support from ankle upwards"
+    ],
+    "description": "Waist-high pantyhose with a smooth finish that sits well under clothing.",
+    "specs": [
+      [
+        "Type",
+        "Compression Pantyhose"
+      ],
+      [
+        "Fit",
+        "True to size – see size guide"
+      ],
+      [
+        "Availability",
+        "Sample data"
+      ]
+    ],
+    "material": "Knit blend (sample – replace with verified material information)",
+    "care": [
+      "Hand wash in lukewarm water with mild soap",
+      "Do not bleach or wring",
+      "Dry flat away from direct heat",
+      "Do not iron"
+    ],
+    "inStock": true,
+    "addedOn": "2026-10-10",
+    "bestSeller": true,
+    "rating": 4.7,
+    "ratingCount": 112
+  },
+  {
+    "id": "travel-socks",
+    "slug": "travel-socks",
+    "name": "Travel Compression Socks",
+    "category": "stockings",
+    "shape": "leg",
+    "price": 799,
+    "mrp": 999,
+    "sizes": [
+      "S/M",
+      "L/XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#F1F5F9"
+      },
+      {
+        "name": "Black",
+        "hex": "#1F2937"
+      },
+      {
+        "name": "Sky",
+        "hex": "#7DD3FC"
+      }
+    ],
+    "grade": "Grade 1",
+    "pressure": "15–20 mmHg",
+    "bestFor": "Flights, road trips and daily walking",
+    "details": [
+      "Light and breathable knit",
+      "Cushioned foot for walking comfort",
+      "Easy to pull on and off"
+    ],
+    "description": "Light, breathable socks for flights, long journeys and comfortable everyday walking.",
+    "specs": [
+      [
+        "Type",
+        "Travel Compression Socks"
+      ],
+      [
+        "Fit",
+        "True to size – see size guide"
+      ],
+      [
+        "Availability",
+        "Sample data"
+      ]
+    ],
+    "material": "Knit blend (sample – replace with verified material information)",
+    "care": [
+      "Hand wash in lukewarm water with mild soap",
+      "Do not bleach or wring",
+      "Dry flat away from direct heat",
+      "Do not iron"
+    ],
+    "inStock": true,
+    "addedOn": "2026-10-18",
+    "bestSeller": true,
+    "rating": 4.3,
+    "ratingCount": 203
+  },
+  {
     "id": "closed-toe-stockings",
     "slug": "closed-toe-stockings",
     "name": "Closed Toe Compression Stockings",
-    "category": "knee-high",
+    "category": "stockings",
     "shape": "leg",
     "price": 1549,
     "mrp": 1949,
@@ -204,8 +354,16 @@ export const products: Product[] = [
       }
     ],
     "compressionLevels": [
-      "Class 1",
-      "Class 2"
+      "Grade 1",
+      "Grade 2"
+    ],
+    "grade": "Grade 2",
+    "pressure": "20–30 mmHg",
+    "bestFor": "Everyday wear",
+    "details": [
+      "Seamless toe for comfort in shoes",
+      "Breathable, soft fabric",
+      "Easy care knit (see care guide)"
     ],
     "description": "Classic closed-toe knee-length stockings with a seamless toe.",
     "specs": [
@@ -222,7 +380,7 @@ export const products: Product[] = [
         "Sample data"
       ]
     ],
-    "material": "Nylon & elastane blend (sample – replace with verified material information)",
+    "material": "Knit blend (sample – replace with verified material information)",
     "care": [
       "Hand wash in lukewarm water with mild soap",
       "Do not bleach or wring",
@@ -236,13 +394,13 @@ export const products: Product[] = [
     "ratingCount": 81
   },
   {
-    "id": "medical-pantyhose",
-    "slug": "medical-pantyhose",
-    "name": "Medical Compression Pantyhose",
-    "category": "pantyhose",
-    "shape": "pantyhose",
-    "price": 2399,
-    "mrp": 2999,
+    "id": "full-arm-sleeve",
+    "slug": "full-arm-sleeve",
+    "name": "Full Arm Compression Sleeve",
+    "category": "sleeves-gloves",
+    "shape": "sleeve",
+    "price": 1299,
+    "mrp": 1699,
     "sizes": [
       "S",
       "M",
@@ -259,15 +417,19 @@ export const products: Product[] = [
         "hex": "#1F2937"
       }
     ],
-    "compressionLevels": [
-      "Class 1",
-      "Class 2"
+    "grade": "Grade 1",
+    "pressure": "15–20 mmHg",
+    "bestFor": "Support for the whole arm",
+    "details": [
+      "Full arm length with soft top band",
+      "Stretches in both directions",
+      "Light enough to wear under sleeves"
     ],
-    "description": "Waist-high pantyhose with a smooth finish that sits well under clothing.",
+    "description": "Full-length arm sleeve with a soft, stretchy knit and a comfortable upper band.",
     "specs": [
       [
         "Type",
-        "Medical Compression Pantyhose"
+        "Full Arm Compression Sleeve"
       ],
       [
         "Fit",
@@ -278,7 +440,7 @@ export const products: Product[] = [
         "Sample data"
       ]
     ],
-    "material": "Nylon & elastane blend (sample – replace with verified material information)",
+    "material": "Knit blend (sample – replace with verified material information)",
     "care": [
       "Hand wash in lukewarm water with mild soap",
       "Do not bleach or wring",
@@ -286,42 +448,47 @@ export const products: Product[] = [
       "Do not iron"
     ],
     "inStock": true,
-    "addedOn": "2026-10-10",
+    "addedOn": "2026-10-12",
     "bestSeller": true,
-    "rating": 4.7,
-    "ratingCount": 112
+    "rating": 4.5,
+    "ratingCount": 64
   },
   {
-    "id": "everyday-support-socks",
-    "slug": "everyday-support-socks",
-    "name": "Everyday Support Compression Socks",
-    "category": "travel",
-    "shape": "leg",
-    "price": 799,
-    "mrp": 999,
+    "id": "compression-gloves",
+    "slug": "compression-gloves",
+    "name": "Compression Gloves",
+    "category": "sleeves-gloves",
+    "shape": "sleeve",
+    "price": 899,
+    "mrp": 1199,
     "sizes": [
-      "S/M",
-      "L/XL"
+      "S",
+      "M",
+      "L"
     ],
     "colors": [
       {
-        "name": "White",
-        "hex": "#F1F5F9"
+        "name": "Beige",
+        "hex": "#E8CDB5"
       },
       {
         "name": "Black",
         "hex": "#1F2937"
-      },
-      {
-        "name": "Sky",
-        "hex": "#7DD3FC"
       }
     ],
-    "description": "Light everyday socks for office days, errands and comfortable walking.",
+    "grade": "Grade 1",
+    "pressure": "15–20 mmHg",
+    "bestFor": "Hand comfort and light support",
+    "details": [
+      "Snug, flexible fit",
+      "Open fingertips for easy use",
+      "Breathable fabric"
+    ],
+    "description": "Soft knit gloves that give gentle support through the hand.",
     "specs": [
       [
         "Type",
-        "Everyday Support Compression Socks"
+        "Compression Gloves"
       ],
       [
         "Fit",
@@ -332,7 +499,7 @@ export const products: Product[] = [
         "Sample data"
       ]
     ],
-    "material": "Nylon & elastane blend (sample – replace with verified material information)",
+    "material": "Knit blend (sample – replace with verified material information)",
     "care": [
       "Hand wash in lukewarm water with mild soap",
       "Do not bleach or wring",
@@ -340,47 +507,47 @@ export const products: Product[] = [
       "Do not iron"
     ],
     "inStock": true,
-    "addedOn": "2026-10-18",
-    "bestSeller": true,
-    "rating": 4.3,
-    "ratingCount": 203
+    "addedOn": "2026-10-30",
+    "bestSeller": false,
+    "rating": 4.2,
+    "ratingCount": 38
   },
   {
-    "id": "travel-stockings",
-    "slug": "travel-stockings",
-    "name": "Travel Compression Stockings",
-    "category": "travel",
-    "shape": "leg",
-    "price": 1199,
-    "mrp": 1499,
+    "id": "abdominal-binder",
+    "slug": "abdominal-binder",
+    "name": "Abdominal Binder",
+    "category": "binders-supports",
+    "shape": "garment",
+    "price": 1799,
+    "mrp": 2299,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "XXL"
     ],
     "colors": [
       {
+        "name": "Beige",
+        "hex": "#E8CDB5"
+      },
+      {
         "name": "White",
         "hex": "#F1F5F9"
-      },
-      {
-        "name": "Black",
-        "hex": "#1F2937"
-      },
-      {
-        "name": "Sky",
-        "hex": "#7DD3FC"
       }
     ],
-    "compressionLevels": [
-      "Class 1"
+    "bestFor": "Adjustable support for the abdomen",
+    "details": [
+      "Adjustable hook-and-loop closure",
+      "Soft inner lining",
+      "Wide panel for even support"
     ],
-    "description": "Breathable stockings made for long flights, train journeys and road trips.",
+    "description": "Wide, adjustable abdominal binder with a soft inner lining and hook-and-loop closure.",
     "specs": [
       [
         "Type",
-        "Travel Compression Stockings"
+        "Abdominal Binder"
       ],
       [
         "Fit",
@@ -391,7 +558,7 @@ export const products: Product[] = [
         "Sample data"
       ]
     ],
-    "material": "Nylon & elastane blend (sample – replace with verified material information)",
+    "material": "Knit blend (sample – replace with verified material information)",
     "care": [
       "Hand wash in lukewarm water with mild soap",
       "Do not bleach or wring",
@@ -399,19 +566,19 @@ export const products: Product[] = [
       "Do not iron"
     ],
     "inStock": true,
-    "addedOn": "2026-11-01",
-    "bestSeller": false,
-    "rating": 4.4,
-    "ratingCount": 67
+    "addedOn": "2026-10-25",
+    "bestSeller": true,
+    "rating": 4.6,
+    "ratingCount": 58
   },
   {
-    "id": "premium-support-garment",
-    "slug": "premium-support-garment",
-    "name": "Premium Medical Support Garment",
-    "category": "garments",
+    "id": "abdominal-support-belt",
+    "slug": "abdominal-support-belt",
+    "name": "Abdominal Support Belt",
+    "category": "binders-supports",
     "shape": "garment",
-    "price": 2899,
-    "mrp": 3599,
+    "price": 1299,
+    "mrp": 1699,
     "sizes": [
       "S",
       "M",
@@ -429,11 +596,17 @@ export const products: Product[] = [
         "hex": "#1F2937"
       }
     ],
-    "description": "Adjustable body support garment with a soft inner lining.",
+    "bestFor": "Everyday waist and abdominal support",
+    "details": [
+      "Lightweight and low-profile",
+      "Easy adjustment",
+      "Breathable panel"
+    ],
+    "description": "Lighter support belt for everyday use, with an easy-to-adjust fit.",
     "specs": [
       [
         "Type",
-        "Premium Medical Support Garment"
+        "Abdominal Support Belt"
       ],
       [
         "Fit",
@@ -444,7 +617,7 @@ export const products: Product[] = [
         "Sample data"
       ]
     ],
-    "material": "Nylon & elastane blend (sample – replace with verified material information)",
+    "material": "Knit blend (sample – replace with verified material information)",
     "care": [
       "Hand wash in lukewarm water with mild soap",
       "Do not bleach or wring",
@@ -452,19 +625,141 @@ export const products: Product[] = [
       "Do not iron"
     ],
     "inStock": true,
-    "addedOn": "2026-10-25",
-    "bestSeller": true,
-    "rating": 4.6,
-    "ratingCount": 58
+    "addedOn": "2026-11-05",
+    "bestSeller": false,
+    "rating": 4.3,
+    "ratingCount": 44
   },
   {
-    "id": "recovery-sleeve",
-    "slug": "recovery-sleeve",
-    "name": "Recovery Support Sleeve",
-    "category": "recovery",
+    "id": "liposuction-garment",
+    "slug": "liposuction-garment",
+    "name": "Liposuction Compression Garment",
+    "category": "liposuction",
     "shape": "garment",
-    "price": 999,
-    "mrp": 1299,
+    "price": 3499,
+    "mrp": 4399,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Beige",
+        "hex": "#E8CDB5"
+      },
+      {
+        "name": "Black",
+        "hex": "#1F2937"
+      }
+    ],
+    "grade": "Grade 2",
+    "pressure": "20–30 mmHg",
+    "bestFor": "Post-procedure wear (as advised by your doctor)",
+    "details": [
+      "Full-coverage design",
+      "Soft, stretchy knit for comfort",
+      "Front closure for easier dressing"
+    ],
+    "description": "Full-coverage body garment made for post-procedure wear, with a soft, stretchy knit.",
+    "specs": [
+      [
+        "Type",
+        "Liposuction Compression Garment"
+      ],
+      [
+        "Fit",
+        "True to size – see size guide"
+      ],
+      [
+        "Availability",
+        "Sample data"
+      ]
+    ],
+    "material": "Knit blend (sample – replace with verified material information)",
+    "care": [
+      "Hand wash in lukewarm water with mild soap",
+      "Do not bleach or wring",
+      "Dry flat away from direct heat",
+      "Do not iron"
+    ],
+    "inStock": true,
+    "addedOn": "2026-11-08",
+    "bestSeller": false,
+    "rating": 4.4,
+    "ratingCount": 29
+  },
+  {
+    "id": "compression-vest",
+    "slug": "compression-vest",
+    "name": "Compression Vest",
+    "category": "liposuction",
+    "shape": "garment",
+    "price": 2599,
+    "mrp": 3299,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Beige",
+        "hex": "#E8CDB5"
+      },
+      {
+        "name": "Black",
+        "hex": "#1F2937"
+      }
+    ],
+    "grade": "Grade 2",
+    "pressure": "20–30 mmHg",
+    "bestFor": "Upper-body support",
+    "details": [
+      "Sleeveless, smooth finish",
+      "Secure front closure",
+      "Wears discreetly under clothing"
+    ],
+    "description": "Sleeveless compression vest with a smooth finish and secure front closure.",
+    "specs": [
+      [
+        "Type",
+        "Compression Vest"
+      ],
+      [
+        "Fit",
+        "True to size – see size guide"
+      ],
+      [
+        "Availability",
+        "Sample data"
+      ]
+    ],
+    "material": "Knit blend (sample – replace with verified material information)",
+    "care": [
+      "Hand wash in lukewarm water with mild soap",
+      "Do not bleach or wring",
+      "Dry flat away from direct heat",
+      "Do not iron"
+    ],
+    "inStock": true,
+    "addedOn": "2026-11-12",
+    "bestSeller": false,
+    "rating": 4.3,
+    "ratingCount": 31
+  },
+  {
+    "id": "facial-compression-mask",
+    "slug": "facial-compression-mask",
+    "name": "Facial Compression Mask",
+    "category": "face-stump",
+    "shape": "garment",
+    "price": 1999,
+    "mrp": 2499,
     "sizes": [
       "S",
       "M",
@@ -472,23 +767,25 @@ export const products: Product[] = [
     ],
     "colors": [
       {
+        "name": "Beige",
+        "hex": "#E8CDB5"
+      },
+      {
         "name": "White",
         "hex": "#F1F5F9"
-      },
-      {
-        "name": "Black",
-        "hex": "#1F2937"
-      },
-      {
-        "name": "Sky",
-        "hex": "#7DD3FC"
       }
     ],
-    "description": "Soft stretch sleeve for rest days and gentle recovery routines.",
+    "bestFor": "Post-procedure facial support (as advised by your doctor)",
+    "details": [
+      "Soft knit with adjustable fit",
+      "Skin-friendly feel",
+      "Breathable fabric"
+    ],
+    "description": "Soft, adjustable facial garment designed for comfortable wear.",
     "specs": [
       [
         "Type",
-        "Recovery Support Sleeve"
+        "Facial Compression Mask"
       ],
       [
         "Fit",
@@ -499,7 +796,7 @@ export const products: Product[] = [
         "Sample data"
       ]
     ],
-    "material": "Nylon & elastane blend (sample – replace with verified material information)",
+    "material": "Knit blend (sample – replace with verified material information)",
     "care": [
       "Hand wash in lukewarm water with mild soap",
       "Do not bleach or wring",
@@ -507,19 +804,19 @@ export const products: Product[] = [
       "Do not iron"
     ],
     "inStock": true,
-    "addedOn": "2026-11-10",
+    "addedOn": "2026-11-15",
     "bestSeller": false,
     "rating": 4.2,
-    "ratingCount": 41
+    "ratingCount": 18
   },
   {
-    "id": "thigh-high-lace",
-    "slug": "thigh-high-lace",
-    "name": "Thigh High Stockings – Lace Band",
-    "category": "thigh-high",
+    "id": "stump-shrinker",
+    "slug": "stump-shrinker",
+    "name": "Stump Shrinker Sock",
+    "category": "face-stump",
     "shape": "leg",
-    "price": 2199,
-    "mrp": 2799,
+    "price": 1699,
+    "mrp": 2199,
     "sizes": [
       "S",
       "M",
@@ -535,15 +832,17 @@ export const products: Product[] = [
         "hex": "#1F2937"
       }
     ],
-    "compressionLevels": [
-      "Class 1",
-      "Class 2"
+    "bestFor": "Residual limb support (as advised by your clinician)",
+    "details": [
+      "Stretchy, smooth knit",
+      "Seamless inner surface",
+      "Easy to put on"
     ],
-    "description": "Thigh-high style with a soft lace-finish top band.",
+    "description": "Stretchy shrinker sock for comfortable residual limb support.",
     "specs": [
       [
         "Type",
-        "Thigh High Stockings – Lace Band"
+        "Stump Shrinker Sock"
       ],
       [
         "Fit",
@@ -554,7 +853,7 @@ export const products: Product[] = [
         "Sample data"
       ]
     ],
-    "material": "Nylon & elastane blend (sample – replace with verified material information)",
+    "material": "Knit blend (sample – replace with verified material information)",
     "care": [
       "Hand wash in lukewarm water with mild soap",
       "Do not bleach or wring",
@@ -562,10 +861,62 @@ export const products: Product[] = [
       "Do not iron"
     ],
     "inStock": true,
-    "addedOn": "2026-11-14",
+    "addedOn": "2026-11-18",
     "bestSeller": false,
-    "rating": 4.5,
-    "ratingCount": 36
+    "rating": 4.1,
+    "ratingCount": 16
+  },
+  {
+    "id": "silicone-gel-sheet",
+    "slug": "silicone-gel-sheet",
+    "name": "Silicone Gel Sheet",
+    "category": "silicone-gel",
+    "shape": "sheet",
+    "price": 699,
+    "mrp": 899,
+    "sizes": [
+      "Small",
+      "Large"
+    ],
+    "colors": [
+      {
+        "name": "Clear",
+        "hex": "#DCE6F2"
+      }
+    ],
+    "bestFor": "Scar care routines (follow your doctor’s advice)",
+    "details": [
+      "Soft and flexible",
+      "Washable and reusable",
+      "Adheres gently without stitching"
+    ],
+    "description": "Soft, reusable silicone sheet that can be washed and used again.",
+    "specs": [
+      [
+        "Type",
+        "Silicone Gel Sheet"
+      ],
+      [
+        "Fit",
+        "True to size – see size guide"
+      ],
+      [
+        "Availability",
+        "Sample data"
+      ]
+    ],
+    "material": "Knit blend (sample – replace with verified material information)",
+    "care": [
+      "Hand wash in lukewarm water with mild soap",
+      "Do not bleach or wring",
+      "Dry flat away from direct heat",
+      "Do not iron"
+    ],
+    "inStock": true,
+    "addedOn": "2026-11-20",
+    "bestSeller": true,
+    "rating": 4.4,
+    "ratingCount": 47
   }
 ];
 
