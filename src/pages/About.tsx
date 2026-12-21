@@ -1,0 +1,8 @@
+import { Link } from 'react-router-dom';
+import { HeartHandshake, Feather, Ruler } from 'lucide-react';
+const v = [{ i: Feather, t: 'Comfort first', d: 'Soft, breathable fabrics you can wear through a full day.' }, { i: Ruler, t: 'Clear sizing', d: 'Plain-language size guidance so you order the right fit.' }, { i: HeartHandshake, t: 'Honest support', d: 'We share what we know and point you to your doctor for medical advice.' }];
+export default function About() {
+  return (<div><section className="bg-brand-soft py-16"><div className="container-x grid items-center gap-10 md:grid-cols-[1fr_300px]"><div><h1 className="text-4xl text-brand-dark sm:text-5xl">Care that feels as good as it fits.</h1><p className="mt-5 text-lg text-brand-muted">ESPOIR offers medical compression garments for everyday comfort and support – from knee-high stockings to pantyhose and body support wear.</p></div><img src={`${import.meta.env.BASE_URL}logo-full.png`} alt="ESPOIR – Move, Recover, Live Better" className="mx-auto w-64" /></div></section>
+    <section className="section"><div className="container-x grid gap-5 md:grid-cols-3">{v.map((x) => <div key={x.t} className="rounded-3xl border border-slate-100 p-6 shadow-soft"><span className="grid h-12 w-12 place-items-center rounded-2xl bg-brand-light text-brand-dark"><x.i /></span><h2 className="mt-4 text-xl">{x.t}</h2><p className="mt-1 text-sm text-brand-muted">{x.d}</p></div>)}</div>
+      <div className="container-x mt-10 max-w-3xl text-brand-muted"><p>Our story: add your founding story, location and team here. Product information on this site is for general guidance and is not medical advice.</p><Link to="/shop" className="btn-primary mt-6">Shop the range</Link></div></section></div>);
+}
