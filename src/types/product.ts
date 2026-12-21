@@ -1,10 +1,12 @@
-export type CategoryId = 'knee-high' | 'thigh-high' | 'pantyhose' | 'garments' | 'travel' | 'recovery';
-export type ProductShape = 'leg' | 'pantyhose' | 'garment';
+export type CategoryId = 'stockings' | 'sleeves-gloves' | 'binders-supports' | 'liposuction' | 'face-stump' | 'silicone-gel';
+export type ProductShape = 'leg' | 'pantyhose' | 'garment' | 'sleeve' | 'sheet';
 export interface ColorOption { name: string; hex: string }
 export interface Product {
   id: string; slug: string; name: string; category: CategoryId; shape: ProductShape;
   price: number; mrp: number; sizes: string[]; colors: ColorOption[];
-  compressionLevels?: string[];
+  compressionLevels?: string[];            // only where applicable
+  grade?: string; pressure?: string;       // SAMPLE values \u2013 confirm with your product specification
+  bestFor: string; details: string[];
   description: string; specs: [string, string][]; material: string; care: string[];
   inStock: boolean; addedOn: string; bestSeller: boolean; rating: number; ratingCount: number; // rating = SAMPLE data
   images?: string[];
