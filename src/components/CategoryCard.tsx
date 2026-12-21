@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { Category } from '../types/product';
 export default function CategoryCard({ cat }: { cat: Category }) {
-  const shape = { leg: 'M38 8H62L60 70Q65 110 58 140Q56 150 66 153Q71 157 56 157H40Q33 157 40 140Q36 100 40 70Z', pantyhose: 'M24 8H76L73 42L67 150Q66 157 56 157H52L50 52L48 157H44Q34 157 34 150L27 42Z', garment: 'M26 20Q50 4 74 20L84 62L72 72V142H28V72L16 62Z' }[cat.shape];
+  const shape = { leg: 'M38 8H62L60 70Q65 110 58 140Q56 150 66 153Q71 157 56 157H40Q33 157 40 140Q36 100 40 70Z', pantyhose: 'M24 8H76L73 42L67 150Q66 157 56 157H52L50 52L48 157H44Q34 157 34 150L27 42Z', garment: 'M26 20Q50 4 74 20L84 62L72 72V142H28V72L16 62Z', sleeve: 'M32 8H68L65 56Q71 104 62 152H38Q29 104 35 56Z', sheet: 'M24 36H76Q84 36 84 44V122Q84 130 76 130H24Q16 130 16 122V44Q16 36 24 36Z' }[cat.shape];
   return (
     <motion.div whileHover={{ y: -4 }} className="overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-soft hover:shadow-lift">
       <Link to={`/shop?cat=${cat.id}`} className="block">

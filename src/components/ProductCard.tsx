@@ -23,6 +23,7 @@ export default function ProductCard({ product: p }: { product: Product }) {
         <Stars value={p.rating} count={p.ratingCount} />
         <Link to={`/product/${p.slug}`} className="line-clamp-2 min-h-[2.5rem] text-sm font-bold leading-snug hover:text-brand-dark">{p.name}</Link>
         <div className="flex items-baseline gap-2"><span className="text-lg font-extrabold text-brand-dark">{formatINR(p.price)}</span>{off > 0 && <span className="text-sm text-brand-muted line-through">{formatINR(p.mrp)}</span>}</div>
+        {p.grade && <p className="text-xs font-bold text-brand-mid">Compression {p.grade}{p.pressure ? ` · ${p.pressure}` : ''}</p>}
         <p className="text-xs text-brand-muted">Sizes: {p.sizes.join(', ')}</p>
         <div className="flex items-center gap-1.5" aria-label="Available colors">{p.colors.map((c) => <span key={c.name} title={c.name} className="h-4 w-4 rounded-full border border-slate-200" style={{ background: c.hex }} />)}</div>
         <div className="mt-auto grid grid-cols-2 gap-2 pt-2">
