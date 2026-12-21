@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AlertTriangle, CheckCircle2 } from 'lucide-react';
 import { useCart } from '../context/CartContext';
-import { useAuth } from '../context/AuthContext';
 import { orderService } from '../services/orders';
 import { isDemo } from '../services/api';
 import { products } from '../data/products';
@@ -11,13 +10,13 @@ import { Summary } from './Cart';
 import { Order } from '../types/order';
 
 export default function Checkout() {
-  const { items, subtotal, shipping, discount, total, clear } = useCart(); const { user } = useAuth();
-  const [f, setF] = useState({ name: user?.name || '', email: user?.email || '', phone: user?.mobile || '', line1: '', city: '', state: '', pincode: '' });
+  const { items, subtotal, shipping, discount, total, clear } = useCart();
+  const [f, setF] = useState({ name: '', email: '', phone: '', line1: '', city: '', state: '', pincode: '' });
   const [errs, setErrs] = useState<Record<string, string>>({}); const [busy, setBusy] = useState(false); const [fail, setFail] = useState(''); const [done, setDone] = useState<Order | null>(null);
 
   if (done) return (<div className="container-x grid place-items-center py-24 text-center"><CheckCircle2 size={52} className="text-emerald-500" /><h1 className="mt-4 text-3xl text-brand-dark">Order placed</h1><p className="mt-2 text-brand-muted">Your order number is <b className="text-brand-ink">#{done.id}</b>.</p>
     {done.local && <p className="mt-3 max-w-md rounded-xl bg-amber-50 p-3 text-sm font-semibold text-amber-800">Demo mode: this order is saved on this device only. No backend is connected, so the store has not received it.</p>}
-    <div className="mt-6 flex gap-3"><Link to="/account?tab=orders" className="btn-primary">View my orders</Link><Link to="/shop" className="btn-ghost">Continue shopping</Link></div></div>);
+    <div className="mt-6 flex gap-3"><Link to="/" className="btn-primary">Back to home</Link><Link to="/shop" className="btn-ghost">Continue shopping</Link></div></div>);
   if (!items.length) return <div className="container-x py-24 text-center"><h1 className="text-3xl">Nothing to check out</h1><Link to="/shop" className="btn-primary mt-6">Browse products</Link></div>;
 
   const validate = () => {
